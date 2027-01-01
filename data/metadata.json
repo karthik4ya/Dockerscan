@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.31.0544",
-  "last_modified": "2026-12-31T05:44:20Z",
-  "cve_count": 3107,
-  "db_size_uncompressed": "3.5M",
-  "checksum_sha256": "800783483410a9c0999e5b3ad3af93aa376f18abf631b0a867e86cf35b80ed8a",
-  "date_range_start": "2026-12-24",
-  "date_range_end": "2026-12-31"
+  "version": "2027.01.01.0603",
+  "last_modified": "2027-01-01T06:03:04Z",
+  "cve_count": 3309,
+  "db_size_uncompressed": "3.6M",
+  "checksum_sha256": "8306395843f426f3f6b406161fedeca14cdbc5a224cded7023ae7d2ea299575a",
+  "date_range_start": "2026-12-25",
+  "date_range_end": "2027-01-01"
 }
